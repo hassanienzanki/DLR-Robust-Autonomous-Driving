@@ -26,3 +26,6 @@ The code evaluates a PPO baseline and a PPO+DLR agent under structured observati
 
 ```bash
 pip install highway-env stable-baselines3 torch gymnasium numpy matplotlib
+
+## License
+This project is licensed under the MIT License. See the `LICENSE` file for details.
